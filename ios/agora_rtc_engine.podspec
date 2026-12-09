@@ -22,14 +22,14 @@ Pod::Spec.new do |s|
   if File.exist?(plugin_dev_path)
     puts '[plugin_dev] Found .plugin_dev file, use vendored_frameworks instead.'
     s.vendored_frameworks = 'libs/*.xcframework', 'libs/*.framework'
-    s.dependency 'AgoraRtcEngine_iOS', '4.6.0'
+    s.dependency 'AgoraRtcEngine_iOS/RtcBasic', '4.6.0'
   else
     # iris dependencies start
     s.dependency 'AgoraIrisRTC_iOS', '4.6.4-build.4'
     # iris dependencies end
 
     # native dependencies start
-    s.dependency 'AgoraRtcEngine_iOS', '4.6.4'
+    s.dependency 'AgoraRtcEngine_iOS/RtcBasic', '4.6.4'
     # native dependencies end
   end
   
